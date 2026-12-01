@@ -1,0 +1,16 @@
+input{
+    padding:20px;
+    margin:20px;
+    font-size:15px;
+    color:black;
+    border-radius: 3%;
+}
+
+button{
+    padding:20px;
+    margin:20px;
+    background-color:gray;
+    border-radius: 10%;
+    /* border: ; */
+}
+
